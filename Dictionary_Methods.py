@@ -11,6 +11,37 @@ arabaLamborgini = {
 # Sonuc = arabaLamborgini.get("Yil")
 
 # Sorgulama İşlemleri
-sonuc = "Model" in arabaLamborgini 
+# sonuc = "Marka" in arabaLamborgini
+# sonuc = len(arabaLamborgini)
 
-print(sonuc)
+#Ekleme İşlemleri
+
+# arabaLamborgini["Renk"] = "Siyah"
+
+#Silme İşlemleri
+
+#arabaLamborgini.pop("Yil")
+
+# arabaLamborgini.popitem()
+
+# del arabaLamborgini["Model"]
+
+# del arabaLamborgini
+
+# arabaLamborgini.clear()
+
+#Objeyi Kopyalama
+
+# Araba = arabaLamborgini.copy()
+
+# Araba["Marka"] = "Ferrari"
+
+# Değer Güncelemme
+
+arabaLamborgini.update({
+    "Marka" : "Bugatti",
+    "Yil" : "2028",
+    "Renk": "Lacivert",
+})
+
+print(arabaLamborgini)
